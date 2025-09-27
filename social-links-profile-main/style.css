@@ -1,0 +1,121 @@
+:root{
+    --Green-active-state: hsl(75, 94%, 57%);
+
+    --White: hsl(0, 0%, 100%);
+    --Grey-700: hsl(0, 0%, 20%);
+    --Grey-800: hsl(0, 0%, 12%);
+    --Grey-900: hsl(0, 0%, 8%);
+}
+
+.russo-one-regular {
+  font-family: "Russo One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--Grey-900);;
+    overflow: hidden;
+    min-height: 100vh;
+    min-width: 100vw;
+    font-family: "Russo One", sans-serif;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile {
+    background-color: var(--Grey-800);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 600px;
+    margin: auto;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.avatar-img{
+    position: relative;
+}
+
+.avatar-img img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-info {
+    text-align: center;
+}
+
+h1 {
+    color: var(--White);
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+h4 {
+    color: var(--Green-active-state);
+    font-size: 13px;
+    font-weight: 600;
+
+}
+
+p {
+    color: var(--White);
+    font-size: 14px;
+    font-weight: 400px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.buttons button{
+    background-color: var(--Grey-700);
+    color: var(--White);
+    box-sizing: border-box;
+    border: none;
+    height: 40px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.buttons button:hover{
+    background-color: var(--Green-active-state);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+@media screen and (max-width: 375px){
+    .profile{
+        align-items: center;
+        width: 90%;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .attribution {
+        font-size: 10px;
+        text-align: center;
+        margin-top: 10px;
+    }
+    
+}
